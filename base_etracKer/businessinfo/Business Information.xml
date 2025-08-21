@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<BusinessInfoDesign class="oracle.dbtools.crest.model.businessinfo.BusinessInfoDesign" name="Business Information" id="26CE6A44-A5A8-054C-881F-1A44AED3E9CB">
+<createdBy>CETECOM</createdBy>
+<createdTime>2025-08-21 02:08:05 UTC</createdTime>
+<ownerDesignName>base_etracKer</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</BusinessInfoDesign>

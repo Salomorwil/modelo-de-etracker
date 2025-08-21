@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="base_etracKer" id="5FBB233A-6B8B-351D-EBE2-FDEBE3E1C800" version="3.5">
+<createdBy>CETECOM</createdBy>
+<createdTime>2025-08-21 02:08:05 UTC</createdTime>
+<ownerDesignName>base_etracKer</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>5FBB233A-6B8B-351D-EBE2-FDEBE3E1C800</designId>
+</OSDM_Design>

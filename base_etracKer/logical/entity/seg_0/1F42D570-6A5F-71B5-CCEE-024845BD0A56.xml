@@ -1,0 +1,64 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="1F42D570-6A5F-71B5-CCEE-024845BD0A56" name="Perfil">
+<createdBy>CETECOM</createdBy>
+<createdTime>2025-08-21 02:08:14 UTC</createdTime>
+<ownerDesignName>base_etracKer</ownerDesignName>
+<engineerTo>
+<item key="6FEE0F20-D947-84B0-0039-3776F7289859" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_perfil" id="B0FA3EEC-0D17-0DDF-7148-9051E2AE94AF">
+<createdBy>CETECOM</createdBy>
+<createdTime>2025-08-21 02:13:01 UTC</createdTime>
+<ownerDesignName>base_etracKer</ownerDesignName>
+<engineerTo>
+<item key="6FEE0F20-D947-84B0-0039-3776F7289859" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombre" id="386352F4-E810-A343-A605-CBE010D71E8F">
+<createdBy>CETECOM</createdBy>
+<createdTime>2025-08-21 02:13:08 UTC</createdTime>
+<ownerDesignName>base_etracKer</ownerDesignName>
+<engineerTo>
+<item key="6FEE0F20-D947-84B0-0039-3776F7289859" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tipo" id="6160CC8E-78A1-EBF2-95A9-112CB166FF4D">
+<createdBy>CETECOM</createdBy>
+<createdTime>2025-08-21 02:15:05 UTC</createdTime>
+<ownerDesignName>base_etracKer</ownerDesignName>
+<engineerTo>
+<item key="6FEE0F20-D947-84B0-0039-3776F7289859" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="31671841-F6C1-82D5-DDA3-18AD31EE21DA" name="Perfil PK">
+<createdBy>CETECOM</createdBy>
+<createdTime>2025-08-21 02:13:05 UTC</createdTime>
+<ownerDesignName>base_etracKer</ownerDesignName>
+<engineerTo>
+<item key="6FEE0F20-D947-84B0-0039-3776F7289859" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>B0FA3EEC-0D17-0DDF-7148-9051E2AE94AF</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Relation_1" directorySegmentName="seg_0" id="A8157E58-7B9E-9ACD-77B7-19164F2C5225">
+<createdBy>CETECOM</createdBy>
+<createdTime>2025-08-21 02:10:23 UTC</createdTime>
+<ownerDesignName>base_etracKer</ownerDesignName>
+<engineerTo>
+<item key="6FEE0F20-D947-84B0-0039-3776F7289859" value="true"/>
+</engineerTo>
+<sourcePk>31671841-F6C1-82D5-DDA3-18AD31EE21DA</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>1F42D570-6A5F-71B5-CCEE-024845BD0A56</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>08D0BA12-73C3-7F55-66B0-3CA391189F50</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

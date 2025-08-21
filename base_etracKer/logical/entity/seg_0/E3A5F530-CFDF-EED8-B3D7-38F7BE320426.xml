@@ -1,0 +1,65 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="E3A5F530-CFDF-EED8-B3D7-38F7BE320426" name="Ejercicio">
+<createdBy>CETECOM</createdBy>
+<createdTime>2025-08-21 02:08:48 UTC</createdTime>
+<ownerDesignName>base_etracKer</ownerDesignName>
+<engineerTo>
+<item key="6FEE0F20-D947-84B0-0039-3776F7289859" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_ejercicio" id="E3F510E6-E2FF-D526-7410-0C862C71F5FF">
+<createdBy>CETECOM</createdBy>
+<createdTime>2025-08-21 02:15:19 UTC</createdTime>
+<ownerDesignName>base_etracKer</ownerDesignName>
+<engineerTo>
+<item key="6FEE0F20-D947-84B0-0039-3776F7289859" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombre_ejercicio" id="F22AB5B1-5E07-F2FD-5A49-72D7468A5751">
+<createdBy>CETECOM</createdBy>
+<createdTime>2025-08-21 02:15:34 UTC</createdTime>
+<ownerDesignName>base_etracKer</ownerDesignName>
+<engineerTo>
+<item key="6FEE0F20-D947-84B0-0039-3776F7289859" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_dia" id="914C63A4-2DCD-7BDB-9DCC-21D462A01226">
+<createdBy>CETECOM</createdBy>
+<createdTime>2025-08-21 02:16:16 UTC</createdTime>
+<generatorID>41F245C4-82F5-C9BA-D183-9FCF7FF0F0FE</generatorID>
+<ownerDesignName>base_etracKer</ownerDesignName>
+<engineerTo>
+<item key="6FEE0F20-D947-84B0-0039-3776F7289859" value="true"/>
+</engineerTo>
+<referedAttribute>EFE7DD9B-356F-F2EF-EFCA-EF6C1F6182E3</referedAttribute>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="48A1149D-655A-9B2C-C3D0-042A0FBF151A" name="Ejercicio PK">
+<createdBy>CETECOM</createdBy>
+<createdTime>2025-08-21 02:13:33 UTC</createdTime>
+<ownerDesignName>base_etracKer</ownerDesignName>
+<engineerTo>
+<item key="6FEE0F20-D947-84B0-0039-3776F7289859" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>E3F510E6-E2FF-D526-7410-0C862C71F5FF</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

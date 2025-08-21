@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<LogicalDesign class="oracle.dbtools.crest.model.design.logical.LogicalDesign" name="Logical" id="819843AC-E0CF-95C9-3093-CD689FFD266B" mainViewID="90C2D09D-1015-64E8-811E-B31FB5248803">
+<createdBy>CETECOM</createdBy>
+<createdTime>2025-08-21 02:08:05 UTC</createdTime>
+<ownerDesignName>base_etracKer</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</LogicalDesign>
